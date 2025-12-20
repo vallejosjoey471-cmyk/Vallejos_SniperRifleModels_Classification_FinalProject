@@ -1,0 +1,10 @@
+0 Accuracy Int...
+1 Barret M82
+2 CheyTac M200
+3 Dragunov SVD
+4 L115A3
+5 M24 Sniper
+6 Remington 70...
+7 Sako TRG
+8 Steyr SSG04
+9 Tikka T3X
